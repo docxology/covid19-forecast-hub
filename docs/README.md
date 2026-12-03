@@ -7,4 +7,5 @@
 | [Archived sample check](example.md) | Validate a local copy of a published baseline forecast. |
 | [Data manuscript](manuscript/README.md) | Forecast data contract, sample evidence and interpretation. |
 | [Manuscript build](build.md) | Render the paper with the pinned Template. |
-| [Upstream notices](reference/upstream-notices.md) | Attribution, terms and governance. |
+| [Archive reference](reference/README.md) | Find upstream notices, source provenance and license. |
+| [Upstream governance](governance/README.md) | Find the CDC practices and policy texts preserved in this fork. |

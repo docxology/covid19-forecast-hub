@@ -10,3 +10,9 @@
   current contribution guidance. Preserve the
   [upstream notices](reference/upstream-notices.md) and attribution when
   updating reader navigation.
+
+## Fork documentation changes
+
+Use a topic branch and open a pull request to `main` for corrections to
+the fork's documentation. Use signed commits, check the links you
+changed, and preserve the published archive files and attribution.
