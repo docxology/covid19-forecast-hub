@@ -1,6 +1,6 @@
 /.github/** @dylanhmorris @O957
 /hub-config/* @dylanhmorris @O957
-/auxiliary_data/weekly-model-submissions/ @dylanhmorris @O957
+/auxiliary-data/weekly-model-submissions/ @dylanhmorris @O957
 /model-output/CovidHub-baseline/ @dylanhmorris @O957
 /model-output/CovidHub-ensemble/ @dylanhmorris @O957
 /model-metadata/ @dylanhmorris @O957

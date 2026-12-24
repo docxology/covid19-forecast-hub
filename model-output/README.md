@@ -152,7 +152,7 @@ Values in the `location` column must be one of the "locations" in this [file](..
 Values in the `output_type` column should be one of
 
 -   `quantile`
--   `samples`
+-   `sample`
 
 This value indicates whether that row corresponds to a quantile forecast or sample trajectories for weekly incident hospital admissions. Samples can either encode both temporal and spatial dependency across forecast `horizon`s and `location`s or just encode temporal dependency across `horizon` but treats each `location` independently.
 
@@ -204,7 +204,7 @@ Teams must provide the following 23 quantiles:
 
 When the predictions are samples, values in the `output_type_id` column are indexes for the samples. The `output_type_id` is used to indicate the dependence across multiple task id variables when samples come from a joint predictive distribution. For example, samples from a joint predictive distribution across `horizon`s for a given `location`, will share `output_type_id` for predictions for different `horizon`s within a same `location`, as shown in the table below:
 
-| origin_date|horizon| location | output_type| output_type_id | value |
+| reference_date |horizon| location | output_type| output_type_id | value |
 |:---------- |:-----:|:-----:| :-------- | :------------ | :---- |
 | 2024-10-15 | -1      |  MA | sample | s0 | - |
 | 2024-10-15 |  0      |  MA | sample | s0 | - |
@@ -224,7 +224,7 @@ Here, `output_type_id = s0` and `output_type_id = s1` specifies that the predict
  distribution across `horizon`s and `location`s can be specified by shared `output_type_id`
   across `location`s and `horizon`s as shown in the example below:
 
-| origin_date|horizon| location | output_type| output_type_id | value |
+| reference_date |horizon| location | output_type| output_type_id | value |
 |:---------- |:-----:|:-----:| :-------- | :------------ | :---- |
 | 2024-10-15 | -1      |  MA | sample | S0 | - |
 | 2024-10-15 |  0      |  MA | sample | S0 | - |
@@ -239,7 +239,7 @@ Here, `output_type_id = s0` and `output_type_id = s1` specifies that the predict
 | 2024-10-15 |  0      |  NH | sample | S1 | - |
 | 2024-10-15 |  1      |  NH | sample | S1 | - |
 
-The above table shows two samples indexed by `output_type_id:` `S1` and `S2` from a joint predictive distribution across `location`s and `horizon`s.
+The above table shows two samples indexed by `output_type_id:` `S0` and `S1` from a joint predictive distribution across `location`s and `horizon`s.
 More details on sample output can be found in the [hubverse documentation of sample output type](https://docs.hubverse.io/en/latest/user-guide/sample-output-type.html).
 
 ### `value`
