@@ -19,10 +19,10 @@ jobs:
 
     steps:
       - name: "Checkout"
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: "Upload to S3 bucket"
-        uses: cdcgov/hubhelpr/actions/s3-bucket-upload@main
+        uses: cdcgov/hubhelpr/actions/s3-bucket-upload@fb1ada0190a8c88a5ce974ae186bdf1e87288e67 # main
         with:
           aws_account: "767397675902"
           dry_run: "false"
