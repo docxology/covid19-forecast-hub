@@ -1,7 +1,9 @@
 # Upstream governance
 
 These CDC policy texts accompany the repository snapshot preserved in this
-fork.
+fork. They are retained as historical records, so links to retired federal
+pages point to web-archive snapshots where a current equivalent is not
+available.
 
 - [Open practices](open-practices.md)
 - [Rules of behavior](rules-of-behavior.md)
