@@ -1,0 +1,17 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "covid19-forecast-hub",
+  "description": "This Docxology fork retains published aggregate forecasts from the CDC COVID-19 Forecast Hub. Forecasts cover weekly hospital admissions and, where submitted, the proportion of emergency department visits attributed to COVID-19.",
+  "version": "3.0.0",
+  "license": "https://spdx.org/licenses/Apache-2.0",
+  "codeRepository": "https://github.com/docxology/covid19-forecast-hub",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Daniel Ari",
+      "familyName": "Friedman"
+    }
+  ],
+  "dateCreated": "2026-12-26"
+}
