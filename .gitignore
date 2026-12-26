@@ -25,3 +25,7 @@ eval-output
 
 # Local manuscript builds
 /output/
+
+# Python bytecode caches
+__pycache__/
+*.pyc

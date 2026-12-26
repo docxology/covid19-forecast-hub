@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this archived forecast snapshot, cite it and the upstream CDC COVID-19 Forecast Hub."
+type: dataset
+title: "COVID-19 Forecast Hub archive (Docxology fork)"
+version: "3.0.0"
+date-released: "2026-12-25"
+license: Apache-2.0
+authors:
+  - family-names: Friedman
+    given-names: Daniel Ari
+    orcid: "https://orcid.org/0000-0001-6232-9096"
+repository-code: "https://github.com/docxology/covid19-forecast-hub"
+url: "https://github.com/docxology/covid19-forecast-hub"
+references:
+  - type: software
+    title: "COVID-19 Forecast Hub"
+    authors:
+      - name: "Centers for Disease Control and Prevention"
+    repository-code: "https://github.com/CDCgov/covid19-forecast-hub"

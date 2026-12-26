@@ -1,7 +1,8 @@
 # Check the archived baseline forecast
 
-Run this Python standard-library example at the repository root. In a
-sparse checkout Git can retrieve the named object on demand.
+Run this Python standard-library example at the repository root. The pinned
+commit is on `main`, so `git show` resolves it in a normal clone and in a
+sparse checkout of this repository.
 
 ```bash
 python3 - <<'PYTHON'
@@ -13,7 +14,7 @@ from hashlib import sha256
 import subprocess
 
 source = (
-    "ac0024aa85933de6ffdb83c625c82e6d471e54c4:"
+    "66e91704bbf4e5761a7be16c8650a44215f566e4:"
     "model-output/CovidHub-baseline/2026-09-26-CovidHub-baseline.csv"
 )
 data = subprocess.check_output(["git", "show", source])
