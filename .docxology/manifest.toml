@@ -3,6 +3,5 @@ repo_id = "covid19-forecast-hub"
 repo_name = "covid19-forecast-hub"
 owner = ""
 orcid = ""
-hum_lab_project = ""
 tags = []
 license_note = ""
