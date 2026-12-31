@@ -6,6 +6,11 @@ All notable changes to this fork are documented in this file.
 
 ### Fixed
 
+- Identify the archive test and manuscript validation workflows in the
+  [CI guide](docs/ci.md) and distinguish them from the R validators.
+  Explain why the dependency cache job is skipped on this fork.
+- Remove the two unused template chapters that duplicated section numbers
+  01 and 04. The six configured manuscript sections are unchanged.
 - Repinned the archived sample-check commit to a `main`-reachable revision
   (`66e91704bbf4e5761a7be16c8650a44215f566e4`) so `git show` works in a fresh
   clone; the CSV content and SHA-256 are unchanged.
